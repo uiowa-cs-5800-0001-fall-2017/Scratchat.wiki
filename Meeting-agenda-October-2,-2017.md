@@ -1,5 +1,3 @@
-# Meeting Agenda October 2, 2017
-
 <p>This meeting requires the attendance of all the group members. No prior preparation needed.</p>
 
 ## Schedule a fixed time for all future meetings
