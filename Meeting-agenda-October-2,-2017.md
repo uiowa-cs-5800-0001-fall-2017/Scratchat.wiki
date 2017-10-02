@@ -38,3 +38,5 @@ Two meetings per week, thirty minutes for each meeting.
 * Learn Node.js!
 
     * <p>learnyounode with <a href="https://c9.io/">cloud9</a></p> (should not take longer than 2 hours!)
+
+* Maintain README.md page and this wiki.
