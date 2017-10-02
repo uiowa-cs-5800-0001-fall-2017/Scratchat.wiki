@@ -1,7 +1,7 @@
-## progress
+## Progress
 
 10/1/2017 - we have a GitHub repo setup. Meeting will be held today.
 
-## archived document
+## Archived Document
 
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-2,-2017">First Meeting</a></p>
