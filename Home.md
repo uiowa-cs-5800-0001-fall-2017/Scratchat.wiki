@@ -1,12 +1,9 @@
 ### info
 #### meeting:
----------------------------------------------
 |       | Day of Week | Time   | Location   |
 |:-----:|:-----------:|:------:|:-----------|
 |first  | Monday      | 4:30PM | MLH Lounge |
 |second | Thursday    | 4:00PM | MLH Lounge |
----------------------------------------------
-
 ## Progress
 
 10/1/2017 - we have a GitHub repo setup. Meeting will be held today.
