@@ -1,5 +1,7 @@
 <p>This meeting requires the attendance of all the group members. No prior preparation needed.</p>
 
+#### check in first.
+
 ## Schedule a fixed time for all future meetings
 
 Two meetings per week, thirty minutes for each meeting.
