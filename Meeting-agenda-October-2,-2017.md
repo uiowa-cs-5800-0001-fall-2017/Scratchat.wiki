@@ -4,7 +4,7 @@
 
 ## Schedule a fixed time for all future meetings
 
-Two meetings per week, thirty minutes for each meeting.
+Two meetings per week, thirty minutes for each meeting. (monday 4:00PM thursday 5:30PM)
 
 ## ZenHub and Balsamiq?
 
