@@ -7,7 +7,10 @@
 ## Progress
 
 10/1/2017 - we have a GitHub repo setup. Meeting will be held today.
+10/2/2017 - We discussed what language we will be using in the future and asked several questions we have to the professor, expecting answers at next meeting.
+10/5/2017 - We had a very brief meeting to touch base on everybody's progress and make sure that everyone has something to work on over the weekend. Aaron had some feedback from the professor, and that really will reflect on how we will scale the project in the future. For the next step, we will be looking into Facebook Messenger API and see whether it is free. Nate should be giving us several sample websites so we can pick one from.
 
 ## Archived Document
 
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-2,-2017">First Meeting</a></p>
+<p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-5,-2017">Second Meeting</a></p>
