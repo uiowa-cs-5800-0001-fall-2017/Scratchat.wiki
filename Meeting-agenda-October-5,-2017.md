@@ -6,7 +6,7 @@ Utsab: absent
 
 everyone else: present
 
-## Things we discussed from last meeting and its feedback
+## Things we discussed from last meeting and their feedbacks
 
 ### More details about the project from the customer
 
