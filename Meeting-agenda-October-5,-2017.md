@@ -3,6 +3,7 @@
 Check-in
 
 Utsab: absent
+
 everyone else: present
 
 ### Things we discussed from last meeting and its feedback
