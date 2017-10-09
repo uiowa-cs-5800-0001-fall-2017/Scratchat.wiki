@@ -16,6 +16,7 @@
 
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-2,-2017">First Meeting</a></p>
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-5,-2017">Second Meeting</a></p>
+<p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-9,-2017">Third Meeting</a></p>
 
 ## Schedule/Timeline
 | Schedule Date| Desc                 |
