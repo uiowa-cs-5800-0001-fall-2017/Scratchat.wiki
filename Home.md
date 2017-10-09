@@ -16,3 +16,14 @@
 
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-2,-2017">First Meeting</a></p>
 <p><a href="https://github.com/uiowa-cs-5800-0001-fall-2017/Scratchat/wiki/Meeting-agenda-October-5,-2017">Second Meeting</a></p>
+
+## Schedule/Timeline
+| Schedule Date| Desc                 |
+|:------------:|:--------------------:|
+| 10/16        | basic website set up |
+| 10/30        | implementing Facebook Chatbot API |
+| 10/30 | demo |
+| 11/13 | implementing Drag n Drop Scratch-like function. |
+| 11/27 | demo |
+| 12/08 | account creation, database mgmt, and project saving. |
+| 12/08 | demo |
