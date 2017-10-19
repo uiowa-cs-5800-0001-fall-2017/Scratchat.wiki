@@ -2,11 +2,13 @@ check in first
 
 ## attendance
 
+everybody except Aaron.
+
 ## previous progress from the last meeting
 
 ### tutorial writing
 
-any ideas?
+We decided to write the tutorial after we set up the website because it would be easier that way.
 
 ### learning 
 
