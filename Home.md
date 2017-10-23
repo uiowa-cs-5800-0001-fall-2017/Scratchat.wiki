@@ -1,4 +1,6 @@
 ### info
+
+<a href="https://uiowa-cs-5800-0001-fall-2017.github.io/Scratchat/index.html">Our Deployed Website</a>
 #### meeting:
 |       | Day of Week | Time   | Location   |
 |:-----:|:-----------:|:------:|:-----------|
